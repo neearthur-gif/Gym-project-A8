@@ -1,0 +1,11 @@
+/out/
+/build/
+.idea/
+*.iml
+*.class
+.DS_Store
+Thumbs.db
+
+# Учебный снимок gym.txt входит в репозиторий. Остальные локальные данные игнорируются.
+/data/*
+!/data/gym.txt
